@@ -1,38 +1,49 @@
-# untitled
+# Game Scorer
 
-This template should help get you started developing with Vue 3 in Vite.
+A Vue 3 application built with Vite and Quasar, designed to help score and manage games played with friends. It features team management, randomized categories, and automatic score tracking.
 
-## Recommended IDE Setup
+## Features
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
+- **Game Management**: Create, resume, and delete games.
+- **Team Scoring**: Track scores for multiple teams across multiple rounds.
+- **Randomized Categories**: Includes default categories like Colors, Friend Events, Shapes, and League Characters, with support for custom categories.
+- **Persistence**: Games and settings are saved locally using browser storage.
 
 ## Project Setup
+
+### Installation
 
 ```sh
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+### Development
+
+Start the development server with hot-reload:
 
 ```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
+### Production
+
+Compile and minify for production:
 
 ```sh
 npm run build
 ```
+
+### Preview
+
+Locally preview the production build:
+
+```sh
+npm run preview
+```
+
+## Built With
+
+- [Vue 3](https://vuejs.org/)
+- [Vite](https://vite.dev/)
+- [Quasar Framework](https://quasar.dev/)
+- [VueUse](https://vueuse.org/)
