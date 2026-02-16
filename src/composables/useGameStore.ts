@@ -1,17 +1,19 @@
-import { ref, computed, watch } from 'vue'
+import { computed, watch } from 'vue'
 import { useStorage } from '@vueuse/core'
-import type { Game, CategorySettings, Team, Round, TeamRoundData } from '../types'
+import type { Game, CategorySettings, Team, Round, TeamRoundData } from '@/types'
 
 export const SEED_CATEGORIES = [
   "Colors",
   "Friend Events",
   "Shapes",
-  "League Characters"
+  "League Characters",
+  "Vacation Spots",
 ]
 
 const games = useStorage<Game[]>('game-scorer-games', [])
 const settings = useStorage<CategorySettings>('game-scorer-settings', {
-  customCategories: []
+  customCategories: [],
+  hiddenSeedCategories: []
 })
 
 export function useGameStore() {
@@ -22,7 +24,8 @@ export function useGameStore() {
   }, { deep: true })
 
   const allCategories = computed(() => {
-    return [...SEED_CATEGORIES, ...settings.value.customCategories]
+    const activeSeeds = SEED_CATEGORIES.filter(cat => !settings.value.hiddenSeedCategories?.includes(cat))
+    return [...activeSeeds, ...settings.value.customCategories]
   })
 
   const createGame = (name: string, teamNames: string[]) => {

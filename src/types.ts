@@ -27,4 +27,5 @@ export interface Game {
 
 export interface CategorySettings {
   customCategories: string[];
+  hiddenSeedCategories: string[];
 }
